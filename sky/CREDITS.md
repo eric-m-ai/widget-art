@@ -6,7 +6,7 @@
 - ce1.png: Ceres in Color (PIA21079). Credit: NASA/JPL-Caltech/UCLA/MPS/DLR/IDA
 - co1.png: Earth Observations taken by Expedition 30 crewmember (iss030e015472). Credit: NASA
 - co2.png: Comet ISON Passes Through Virgo (GSFC_20171208_Archive_e001322). Credit: NASA/MSFC/Aaron Kingery
-- co3.png: Ancient Comet Spotted Over Southeast Louisiana Near NASA Michoud (EPB_Comet-TsuchinchanATLAS-C2023A3). Credit: Eric Bordelon
+- co3.png: Ancient Comet Spotted Over Southeast Louisiana Near NASA Michoud (EPB_Comet-TsuchinchanATLAS-C2023A3). Credit: NASA/Eric Bordelon
 - ec1.png: 2017 Total Solar Eclipse (NHQ201708210100). Credit: NASA/Aubrey Gemignani
 - ed1.png: Partial Solar Eclipse (NHQ202106100012). Credit: NASA/Bill Ingalls
 - gx1.png: Whirlpool Galaxy (PIA04230). Credit: NASA and The Hubble Heritage Team STScI/AURA Acknowledgement: N. Scoville Caltech and T. Rector NOAO
@@ -38,7 +38,7 @@
 - sa1.png: Saturn … Four Years On (PIA11141). Credit: NASA/JPL/Space Science Institute
 - sa2.png: Saturn from Far and Near Hubble Space Telescope (PIA05982). Credit: NASA, ESA and Erich Karkoschka University of Arizona
 - sa3.png: Hubble Observes a New Saturn Storm (PIA01464). Credit: NASA/JPL/STScI
-- sa4.png: The Greatest Saturn Portrait ...Yet (PIA06193). Credit: NASA/JPL/Space Science Institute
+- sa4.png: A Change of Seasons on Saturn - October, 1999 (PIA03161). Credit: NASA and The Hubble Heritage Team STScI/AURAAcknowledgment: R.G. French Wellesley College, J. Cuzzi NASA/Ames, L. Dones SwRI, and J. Lissauer NASA/Ames
 - su1.png: C3-class Solar Flare Erupts on Sept. 8, 2010 [Full Disk] (GSFC_20171208_Archive_e001978). Credit: NASA/SDO
 - su2.png: Full disk view of the sun June 21, 2010 (GSFC_20171208_Archive_e002035). Credit: NASA
 - su3.png: SDO:AIA Full-Disk View of Launching Filament (GSFC_20171208_Archive_e002069). Credit: NASA/GSFC/SVS/SDO
