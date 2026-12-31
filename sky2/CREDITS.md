@@ -8,7 +8,7 @@
 - co2.png: Comet ISON Passes Through Virgo (GSFC_20171208_Archive_e001322). Credit: NASA/MSFC/Aaron Kingery
 - co3.png: Ancient Comet Spotted Over Southeast Louisiana Near NASA Michoud (EPB_Comet-TsuchinchanATLAS-C2023A3). Credit: NASA/Eric Bordelon
 - ec1.png: 2017 Total Solar Eclipse (NHQ201708210100). Credit: (NASA/Aubrey Gemignani)
-- ed1.png: Partial Solar Eclipse (NHQ202106100010). Credit: NASA/Bill Ingalls
+- eg1.png: Ring of Fire: 2023 Annular Solar Eclipse Broadcast (GSFC_20231014_Annular_Solar_Eclipse), still frame, Albuquerque, October 14, 2023. Credit: NASA
 - ek1.png: Riding a Trail of Debris (PIA07222). Credit: NASA/JPL-Caltech/Univ. of Minn.
 - ev1.png: View of Astronaut Bruc McCandless during EVA (S84-27023). Credit: NASA
 - gx1.png: Whirlpool Galaxy (PIA04230). Credit: NASA and The Hubble Heritage Team STScI/AURA Acknowledgement: N. Scoville Caltech and T. Rector NOAO
