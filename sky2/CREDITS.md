@@ -37,8 +37,8 @@
 - ne2.png: Neptune Full Disk (PIA00046). Credit: NASA/JPL
 - pl1.png: The Seven Sisters Pose for Spitzer (PIA09263). Credit: NASA/JPL-Caltech
 - pl2.png: Pink Pleiades (PIA09262). Credit: NASA/JPL-Caltech
-- sa1.png: Saturn's Rings in Ultraviolet Light (GSFC_20171208_Archive_e002157). Credit: NASA and E. Karkoschka (University of Arizona)
-- sa2.png: Saturn from Far and Near Hubble Space Telescope (PIA05982). Credit: NASA, ESA and Erich Karkoschka University of Arizona
+- sa1.png: Saturn from Far and Near Hubble Space Telescope (PIA05982). Credit: NASA, ESA and Erich Karkoschka University of Arizona
+- sa2.png: Saturn's Rings in Ultraviolet Light (GSFC_20171208_Archive_e002157). Credit: NASA and E. Karkoschka (University of Arizona)
 - sa3.png: A Change of Seasons on Saturn - October, 1996 (PIA03158). Credit: NASA and The Hubble Heritage Team STScI/AURAAcknowledgment: R.G. French Wellesley College, J. Cuzzi NASA/Ames, L. Dones SwRI, and J. Lissauer NASA/Ames
 - sa4.png: A Change of Seasons on Saturn - October, 1999 (PIA03161). Credit: NASA and The Hubble Heritage Team STScI/AURAAcknowledgment: R.G. French Wellesley College, J. Cuzzi NASA/Ames, L. Dones SwRI, and J. Lissauer NASA/Ames
 - su1.png: C3-class Solar Flare Erupts on Sept. 8, 2010 [Full Disk] (GSFC_20171208_Archive_e001978). Credit: NASA/SDO
