@@ -37,16 +37,16 @@
 - ne2.png: Neptune Full Disk (PIA00046). Credit: NASA/JPL
 - pl1.png: The Seven Sisters Pose for Spitzer (PIA09263). Credit: NASA/JPL-Caltech
 - pl2.png: Pink Pleiades (PIA09262). Credit: NASA/JPL-Caltech
-- sa1.png: Saturn from Far and Near Hubble Space Telescope (PIA05982). Credit: NASA, ESA and Erich Karkoschka University of Arizona
-- sa2.png: Saturn's Rings in Ultraviolet Light (GSFC_20171208_Archive_e002157). Credit: NASA and E. Karkoschka (University of Arizona)
+- sa1.png: Saturn's Rings in Ultraviolet Light (GSFC_20171208_Archive_e002157). Credit: NASA and E. Karkoschka (University of Arizona)
+- sa2.png: Saturn from Far and Near Hubble Space Telescope (PIA05982). Credit: NASA, ESA and Erich Karkoschka University of Arizona
 - sa3.png: A Change of Seasons on Saturn - October, 1996 (PIA03158). Credit: NASA and The Hubble Heritage Team STScI/AURAAcknowledgment: R.G. French Wellesley College, J. Cuzzi NASA/Ames, L. Dones SwRI, and J. Lissauer NASA/Ames
 - sa4.png: A Change of Seasons on Saturn - October, 1999 (PIA03161). Credit: NASA and The Hubble Heritage Team STScI/AURAAcknowledgment: R.G. French Wellesley College, J. Cuzzi NASA/Ames, L. Dones SwRI, and J. Lissauer NASA/Ames
-- su1.png: C3-class Solar Flare Erupts on Sept. 8, 2010 [Full Disk] (GSFC_20171208_Archive_e001978). Credit: NASA/SDO
-- su2.png: Full disk view of the sun June 21, 2010 (GSFC_20171208_Archive_e002035). Credit: NASA/SDO
-- su3.png: Image of Sun From NASA's Solar Dynamics Observatory (PIA26681). Credit: NASA/GSFC/Solar Dynamics Observatory
-- su4.png: Solar Activity Seen at Sunspot Site Tracked by Mars Rover (PIA19680). Credit: NASA/GSFC/SDO
-- su5.png: The Sun Forms a Question (PIA22197). Credit: NASA/GSFC/Solar Dynamics Observatory
-- su6.png: Pulses from the Sun (PIA17669). Credit: NASA/SDO/AIA
+- su1.png: Pulses from the Sun (PIA17669). Credit: NASA/SDO/AIA
+- su2.png: C3-class Solar Flare Erupts on Sept. 8, 2010 [Full Disk] (GSFC_20171208_Archive_e001978). Credit: NASA/SDO
+- su3.png: Full disk view of the sun June 21, 2010 (GSFC_20171208_Archive_e002035). Credit: NASA/SDO
+- su4.png: Image of Sun From NASA's Solar Dynamics Observatory (PIA26681). Credit: NASA/GSFC/Solar Dynamics Observatory
+- su5.png: Solar Activity Seen at Sunspot Site Tracked by Mars Rover (PIA19680). Credit: NASA/GSFC/SDO
+- su6.png: The Sun Forms a Question (PIA22197). Credit: NASA/GSFC/Solar Dynamics Observatory
 - ur1.png: Uranus as seen by NASA Voyager 2 (PIA18182). Credit: NASA/JPL-Caltech
 - ve1.png: Venus from Mariner 10 (PIA23791). Credit: NASA/JPL-Caltech
 - ve2.png: Venus - Computer Simulated Global View Centered at 90 Degrees East Longitude (PIA00270). Credit: NASA/JPL
