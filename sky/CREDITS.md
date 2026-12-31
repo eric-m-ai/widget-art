@@ -1,0 +1,53 @@
+# Sky pictures
+
+49 pictures from the NASA Image and Video Library (images.nasa.gov), cropped and resized. Source: NASA. Use does not imply endorsement by NASA.
+
+- as1.png: Full View of Vesta (PIA15678). Credit: NASA/JPL-Caltech/UCLA/MPS/DLR/IDA
+- ce1.png: Ceres in Color (PIA21079). Credit: NASA/JPL-Caltech/UCLA/MPS/DLR/IDA
+- co1.png: Earth Observations taken by Expedition 30 crewmember (iss030e015472). Credit: NASA
+- co2.png: Comet ISON Passes Through Virgo (GSFC_20171208_Archive_e001322). Credit: NASA/MSFC/Aaron Kingery
+- co3.png: Ancient Comet Spotted Over Southeast Louisiana Near NASA Michoud (EPB_Comet-TsuchinchanATLAS-C2023A3). Credit: Eric Bordelon
+- ec1.png: 2017 Total Solar Eclipse (NHQ201708210100). Credit: NASA/Aubrey Gemignani
+- ed1.png: Partial Solar Eclipse (NHQ202106100012). Credit: NASA/Bill Ingalls
+- gx1.png: Whirlpool Galaxy (PIA04230). Credit: NASA and The Hubble Heritage Team STScI/AURA Acknowledgement: N. Scoville Caltech and T. Rector NOAO
+- ju1.png: Hubble Captures Vivid Auroras in Jupiter’s Atmosphere (hubble-captures-vivid-auroras-in-jupiters-atmosphere_28000029525_o). Credit: NASA, ESA, and J. Nichols (University of Leicester)
+- ju2.png: High Resolution Globe of Jupiter (PIA02873). Credit: NASA/JPL/University of Arizona
+- ju3.png: Cassini Jupiter Portrait (PIA04866). Credit: NASA/JPL/Space Science Institute
+- ju4.png: Jupiter (PIA00343). Credit: NASA/JPL/USGS
+- ma1.png: Hubble Captures Best View of Mars Ever Obtained from Earth (PIA03154). Credit: NASA and the Hubble Heritage Team STScI/AURAAcknowledgment: J. Bell Cornell U., P. James U. Toledo, M. Wolff Space Science Institute, A. Lubenow STScI, J. Neubert MIT/Cornell
+- ma2.png: Global Color Views of Mars (PIA00407). Credit: NASA/JPL/USGS
+- ma3.png: Mars Daily Global Image from April 1999 (PIA02653). Credit: NASA/JPL/MSSS
+- ma4.png: Mars 2003 (PIA04591). Credit: NASA/JPL/Malin Space Science Systems
+- ma5.png: A Closer Hubble Encounter With Mars - Tharsis (PIA01590). Credit: Steve Lee University of Colorado, Jim Bell Cornell University, Mike Wolff Space Science Institute, and NASA
+- me1.png: Colors of the Innermost Planet: View 1 (PIA16853). Credit: NASA/Johns Hopkins University Applied Physics Laboratory/Carnegie Institution of Washington
+- me2.png: A Color View of the Solar System Innermost Planet (PIA12365). Credit: NASA/Johns Hopkins University Applied Physics Laboratory/Carnegie Institution of Washington
+- me3.png: Unmasking the Secrets of Mercury (PIA19419). Credit: NASA/Johns Hopkins University Applied Physics Laboratory/Carnegie Institution of Washington
+- me4.png: Mercury as Never Seen Before (PIA11245). Credit: NASA/Johns Hopkins University Applied Physics Laboratory/Carnegie Institution of Washington
+- mt1.png: Perseid Meteor Shower (NHQ202108110001). Credit: NASA/Bill Ingalls
+- mt2.png: Perseid Meteor Shower (NHQ202108100009). Credit: NASA/Bill Ingalls
+- mt3.png: Perseid Meteor Shower (NHQ202108110005). Credit: NASA/Bill Ingalls
+- mt4.png: Meteor Shower (NHQ202508030001). Credit: NASA/Bill Ingalls
+- mw1.png: Great Observatories Unique Views of the Milky Way (PIA12348). Credit: NASA/JPL-Caltech/ESA/CXC/STScI
+- mw2.png: The Milky Way Center Aglow with Dust (PIA03653). Credit: NASA/JPL-Caltech
+- mw3.png: Goldstone’s DSS-15 Antenna and the Milky Way (PIA26718). Credit: NASA/JPL-Caltech
+- ne1.png: PIA01492 (PIA01492). Credit: NASA/JPL
+- ne2.png: Neptune Full Disk (PIA00046). Credit: NASA/JPL
+- pl1.png: The Seven Sisters Pose for Spitzer (PIA09263). Credit: NASA/JPL-Caltech
+- pl2.png: Pink Pleiades (PIA09262). Credit: NASA/JPL-Caltech
+- ro1.png: KSC-2013-1271 (2013-1271). Credit: NASA/Glenn Benson
+- sa1.png: Saturn … Four Years On (PIA11141). Credit: NASA/JPL/Space Science Institute
+- sa2.png: Saturn from Far and Near Hubble Space Telescope (PIA05982). Credit: NASA, ESA and Erich Karkoschka University of Arizona
+- sa3.png: Hubble Observes a New Saturn Storm (PIA01464). Credit: NASA/JPL/STScI
+- sa4.png: The Greatest Saturn Portrait ...Yet (PIA06193). Credit: NASA/JPL/Space Science Institute
+- su1.png: C3-class Solar Flare Erupts on Sept. 8, 2010 [Full Disk] (GSFC_20171208_Archive_e001978). Credit: NASA/SDO
+- su2.png: Full disk view of the sun June 21, 2010 (GSFC_20171208_Archive_e002035). Credit: NASA
+- su3.png: SDO:AIA Full-Disk View of Launching Filament (GSFC_20171208_Archive_e002069). Credit: NASA/GSFC/SVS/SDO
+- su4.png: Sun Emits a Mid-Level Flare on Dec. 4, 2014 (GSFC_20171208_Archive_e000878). Credit: NASA/SDO
+- su5.png: SDO Pick of the Week (GSFC_20171208_Archive_e000138). Credit: NASA/SDO
+- su6.png: Amazing Hi-Def CME (GSFC_20171208_Archive_e001767). Credit: NASA/GSFC/SDO
+- ur1.png: Uranus as seen by NASA Voyager 2 (PIA18182). Credit: NASA/JPL-Caltech
+- ve1.png: Venus from Mariner 10 (PIA23791). Credit: NASA/JPL-Caltech
+- ve2.png: Global view of Venus from Magellan, Pioneer, and Venera data (S91-50688). Credit: NASA
+- ve3.png: Venus Cloud Patterns colorized and filtered (PIA00072). Credit: NASA/JPL
+- ve4.png: Venus - Computer Simulated Global View of the Northern Hemisphere (PIA00271). Credit: NASA/JPL
+- ve5.png: Hemispheric View of Venus Centered at 270° East Longitude (PIA00160). Credit: NASA/JPL/USGS
